@@ -1,0 +1,32 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "task_card_background",
+      "value": "#3B6FE8"
+    },
+    {
+      "name": "word_color",
+      "value": "#1F2937"
+    },
+    {
+      "name": "page_background",
+      "value": "#FFF5F7FA"
+    },
+    {
+      "name": "text_main",
+      "value": "#FF1F2937"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#FF6B7280"
+    },
+    {
+      "name": "color_primary",
+      "value": "#FF3B6FE8"
+    }
+  ]
+}
